@@ -1,3 +1,7 @@
+## Deeltaken:
+[Break the web](https://github.com/Lmikkers/break-the-web)
+[JS Fundamentals](https://github.com/Lmikkers/js-fundamentals)
+
 ## Criteria
 *Definitions of done*
 
