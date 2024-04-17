@@ -1,6 +1,11 @@
 ## Deeltaken:
-* [Break the web](https://github.com/Lmikkers/break-the-web)
-* [JS Fundamentals](https://github.com/Lmikkers/js-fundamentals)
+#### [Break the web](https://github.com/Lmikkers/break-the-web)
+> Het Web laten 'breken' door features van het platform bewust uit te zetten
+
+#### [JS Fundamentals](https://github.com/Lmikkers/js-fundamentals)
+> Leer zelfstanding Javascript om te gebruiken in de leertaken
+
+
 
 ## Criteria
 *Definitions of done*
